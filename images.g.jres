@@ -1,0 +1,22 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiIiIiIiIiICGZmZmZmaGgIaWlpaWZoZohmZmZmZmVmiGZmZmZmZFZoZmZmZmZiRohmZmZmZmRWiGZmZmZmZWgIZmZmZmZoaAhmZmZmZmhgCIiIiIiIiIAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "StarShip"
+    },
+    "image2": {
+        "data": "hwQQABAAAAAAACAAAAAAAAAgEgIAAAAAACARRAQAAAAAIhFSVQAAAAASEUIEAAAAABIfAgAAAAAAEhECAAAAAAAiEQIAAAAAIBIRAgAAAAAgER8CAAAAACASEQIAAAAAABIRQgQAAAAAIhFSVQAAAAAgEUQEAAAAACASAgAAAAAAACAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "EvilCloud"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALC7uwAAAAAzMzOzAAAAAACwu7sAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Happiness"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
