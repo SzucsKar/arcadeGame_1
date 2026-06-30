@@ -1,5 +1,11 @@
+controller.B.onEvent(ControllerButtonEvent.Pressed, function () {
+    mySprite.setPosition(74, 109)
+})
 controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
     projectile = sprites.createProjectileFromSprite(assets.image`Happiness`, mySprite, 0, -50)
+})
+info.onScore(3, function () {
+    info.changeCountdownBy(10)
 })
 sprites.onOverlap(SpriteKind.Projectile, SpriteKind.Enemy, function (sprite, otherSprite) {
     sprites.destroy(otherSprite, effects.hearts, 200)
@@ -136,10 +142,12 @@ scene.setBackgroundImage(img`
     `)
 mySprite = sprites.create(assets.image`StarShip`, SpriteKind.Player)
 mySprite2 = sprites.create(assets.image`EvilCloud`, SpriteKind.Enemy)
-let mySprite3 = sprites.create(assets.image`Happiness`, SpriteKind.Projectile)
-info.setScore(0)
 mySprite.setPosition(74, 109)
-info.startCountdown(10)
+info.startCountdown(30)
+info.setScore(0)
 game.onUpdate(function () {
     controller.moveSprite(mySprite)
+})
+game.onUpdateInterval(500, function () {
+    mySprite2.setVelocity(randint(-30, 30), randint(-30, 30))
 })
